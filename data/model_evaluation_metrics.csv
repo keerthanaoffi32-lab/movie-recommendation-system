@@ -1,0 +1,6 @@
+model,k_factors,RMSE,MAE,Precision@10,Recall@10,NDCG@10
+Global-Mean Baseline,0,1.0488,0.8316,0.0012,0.0005,0.001
+Bias Baseline,0,0.8778,0.6707,0.0216,0.0188,0.0255
+SGD Matrix Factorization,10,0.8775,0.6705,0.0226,0.019,0.0371
+SGD Matrix Factorization,20,0.8756,0.6691,0.0251,0.0194,0.0396
+SGD Matrix Factorization,50,0.8735,0.667,0.0273,0.02,0.0443
