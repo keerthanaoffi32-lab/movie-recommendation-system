@@ -1,5 +1,7 @@
 # Movie Recommendation System (Matrix Factorization from Scratch)
 
+**Live Demo:** [Open Interactive Dashboard](https://movie-recommendation-mf.streamlit.app)
+
 An end-to-end movie recommendation engine built from scratch in **Python** and **NumPy** using **Stochastic Gradient Descent (SGD) Matrix Factorization** with user/item bias terms and L2 regularization, paired with an interactive **Streamlit** app for personalized recommendations and cosine-similarity movie search.
 
 ## Dataset
