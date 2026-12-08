@@ -68,7 +68,7 @@ movie-recommendation-system/
 
 ## How to Run Locally
 ```bash
-git clone [https://github.com/keerthanaoffi32-lab/movie-recommendation-system.git](https://github.com/keerthanaoffi32-lab/movie-recommendation-system.git)
+git clone https://github.com/keerthanaoffi32-lab/movie-recommendation-system.git
 cd movie-recommendation-system
 python -m venv venv
 venv\Scripts\activate
